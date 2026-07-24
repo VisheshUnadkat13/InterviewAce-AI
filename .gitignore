@@ -1,0 +1,97 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# macOS
+# ==========================
+.DS_Store
+
+# ==========================
+# Windows
+# ==========================
+Thumbs.db
+
+# ==========================
+# Logs
+# ==========================
+logs/
+*.log
+
+# ==========================
+# Streamlit
+# ==========================
+.streamlit/secrets.toml
+
+# ==========================
+# Uploaded Files
+# ==========================
+uploads/resumes/*
+uploads/audio/*
+uploads/job_descriptions/*
+
+# Keep folders
+!uploads/resumes/.gitkeep
+!uploads/audio/.gitkeep
+!uploads/job_descriptions/.gitkeep
+
+# ==========================
+# Generated Reports
+# ==========================
+reports/generated/*
+!reports/generated/.gitkeep
+
+# ==========================
+# Excel Logs
+# ==========================
+data/Interview_Log.xlsx
+
+# ==========================
+# Audio Files
+# ==========================
+*.wav
+*.mp3
+*.aac
+
+# ==========================
+# Cache
+# ==========================
+.cache/
+.pytest_cache/
+
+# ==========================
+# Jupyter
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# Build
+# ==========================
+build/
+dist/
+*.egg-info/
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.bak
